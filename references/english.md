@@ -15,9 +15,13 @@ audience, not by whether it contains a word associated with AI writing.
   "you'll" into formal notices, or remove contractions from a casual email
   merely to sound more professional.
 - Preserve the source's variety of English unless a target is specified.
-  Do not casually switch spelling, date order, punctuation conventions, or
-  region-specific vocabulary. Ask about a numerical date only if resolving it
-  is necessary to make the requested edit.
+  Do not casually switch spelling, punctuation conventions, or regional
+  vocabulary. Keep numeric dates as written unless asked to reformat them.
+  If the task requires interpreting an ambiguous date, ask before choosing.
+- Use straight quotation marks and apostrophes by default in a keyboard-typed
+  message. Prefer a simple sentence break or ordinary punctuation for optional
+  pauses; do not make a spaced hyphen the English default. For publication,
+  follow the house style or consistent source typography.
 - Active voice is useful when the actor is known and relevant. Keep passive
   voice when the actor is unknown or the object deserves emphasis.
 

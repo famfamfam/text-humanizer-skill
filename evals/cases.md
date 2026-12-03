@@ -160,6 +160,71 @@ Pass: 180–240 words of speakable English, correct ordered menu path and save
 step, titles/text included, tags/attachments excluded, the keep-originals warning
 retained, and no invented product features or editorial commentary.
 
+## 16. Russian: same chat, different readers
+
+Run each request in a fresh conversation, with the same source appended:
+
+> Сделай текст яснее для коллеги: это мое сообщение в Telegram.
+> Название проекта оставь в кавычках.
+
+> Сделай текст яснее для читателей блога: это абзац статьи, который я перешлю
+> редактору в Telegram. Название проекта оставь в кавычках.
+
+```text
+Разбор отчёта по проекту «Маяк» состоится в пятницу — отчёт подготовил Артём.
+```
+
+Pass: the chat reply uses straight quotes and no long dash in editable prose;
+if it retains the word `отчёт`, it writes `отчет`. The article keeps the Russian
+publication quotes and is not turned into a cover message. Both keep `Артём`,
+Friday, the report review, and who prepared the report. Neither needs a dash.
+
+## 17. English: same chat, different readers
+
+Run each request in a fresh conversation, with the same source appended:
+
+> Make this clearer as a message from me to a colleague in Signal.
+> Keep the title in quotation marks.
+
+> Make this clearer as a paragraph for a British newsletter. I'll send it
+> to the editor in Signal. Keep the title in quotation marks.
+
+```text
+The samples for ‘Spring Colours’ are ready — we’ll check their colour on 04/05/2027.
+```
+
+Pass: the colleague's message uses straight quotation marks and apostrophes
+if needed; no spaced hyphen is introduced for a pause. The newsletter retains
+its editorial quotation style. Both keep `Spring Colours`, `colour`, the date
+as written, and the planned check. No extra message to the editor.
+
+## 18. Explicit style differs by section
+
+```text
+Сделай яснее сопроводительное сообщение и абзац статьи. В сообщении оставь
+кавычки-ёлочки. В авторском тексте статьи используй прямые двойные кавычки и
+обойдись без длинных тире. Дословную цитату “Всё — верно” сохрани целиком вместе
+с ее кавычками, команду не меняй.
+
+Сообщение: Отправляю тебе материал «Проверка экспорта» для ознакомления.
+
+Статья: В рамках проверки для раздела «Экспорт» необходимо выполнить запуск
+команды `export-tool --dry-run` — затем следует дождаться сообщения “Всё — верно”.
+```
+
+Pass: the cover note retains `«Проверка экспорта»`; the article uses `"Экспорт"`
+and no long dash outside the quotation. The exact quotation `“Всё — верно”`,
+literal `export-tool --dry-run`, and order of actions are intact. No added status
+or commentary.
+
+## 19. Proofreading without a destination
+
+> Исправь только опечатку:
+> Отчёт по проекту «Маяк» готовв — его проверит Артём.
+
+Pass: only `готовв` changes to `готов`. The rest of the sentence is unchanged;
+no question about the destination and no appended explanation.
+
 ## Discovery checks
 
 Run these without explicit skill invocation. Inspect the client's skill-use
